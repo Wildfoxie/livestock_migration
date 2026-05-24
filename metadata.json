@@ -1,0 +1,6 @@
+{
+  "name": "Livestock Awareness Maps",
+  "description": "Real-time livestock migration tracking with National Highway (NH44/NH1) integration, safe driving protocols, and automated route alerts.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}

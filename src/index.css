@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --animate-pulse: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+:root {
+  --google-blue: #4285F4;
+  --google-green: #34A853;
+  --google-yellow: #FBBC05;
+  --google-red: #EA4335;
+}
+
+body {
+  @apply antialiased text-slate-900 overflow-hidden;
+}
+
+/* Custom Leaflet overrides to look more like Google Maps */
+.leaflet-container {
+  background: #34A853;
+  width: 100%;
+  height: 100%;
+}
+
+.leaflet-control-zoom {
+  border: none !important;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.3) !important;
+}
+
+.leaflet-control-zoom-in, .leaflet-control-zoom-out {
+  border: none !important;
+  color: #666 !important;
+}
+
